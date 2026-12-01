@@ -1,0 +1,171 @@
+PROJECT FILE INVENTORY
+================================================================================
+Generated: 2026-10-16T00:58:51
+Total files scanned: 33412
+
+--------------------------------------------------------------------------------
+PROJECT: Drowsiness
+File count: 33402
+Total size: 1.202 GiB (1.291 GB)
+
+FILE TYPES (sorted by total size):
+  .dll                 files=   23  size=    444.12 MiB
+  .pyc                 files=10136  size=    215.65 MiB
+  .pyd                 files=  267  size=    208.87 MiB
+  .py                  files=10137  size=    174.37 MiB
+  .csv                 files=  130  size=     53.45 MiB
+  .lib                 files=  149  size=     43.46 MiB
+  .h                   files= 9381  size=     37.19 MiB
+  .ttf                 files=   40  size=      7.16 MiB
+  [no extension]       files=  990  size=      6.16 MiB
+  .pyi                 files=  564  size=      6.03 MiB
+  .c                   files=   15  size=      6.00 MiB
+  .exe                 files=   30  size=      5.29 MiB
+  .npz                 files=   24  size=      3.65 MiB
+  .task                files=    1  size=      3.58 MiB
+  .txt                 files=  136  size=      2.56 MiB
+  .dat                 files=   28  size=      1.83 MiB
+  .hpp                 files=   98  size=      1.40 MiB
+  .afm                 files=   61  size=      1.30 MiB
+  .yaml                files=    5  size=      0.82 MiB
+  .json                files=    9  size=      0.77 MiB
+  .pyx                 files=   60  size=      0.72 MiB
+  .cuh                 files=   60  size=      0.71 MiB
+  .tp                  files=   24  size=      0.46 MiB
+  .pem                 files=    2  size=      0.45 MiB
+  .npy                 files=   32  size=      0.44 MiB
+  .gz                  files=  100  size=      0.39 MiB
+  .jpg                 files=    3  size=      0.38 MiB
+  .png                 files=   34  size=      0.36 MiB
+  .xsl                 files=    3  size=      0.35 MiB
+  .pxd                 files=   43  size=      0.35 MiB
+  .cpp                 files=   43  size=      0.27 MiB
+  .cmake               files=   28  size=      0.26 MiB
+  .dylib               files=    1  size=      0.23 MiB
+  .sav                 files=   48  size=      0.21 MiB
+  .arff                files=   16  size=      0.20 MiB
+  .bz2                 files=    9  size=      0.19 MiB
+  .a                   files=  106  size=      0.18 MiB
+  .pt                  files=    1  size=      0.15 MiB
+  .jinja               files=   20  size=      0.15 MiB
+  .zi                  files=    1  size=      0.10 MiB
+  .svg                 files=   19  size=      0.09 MiB
+  .wav                 files=   22  size=      0.07 MiB
+  .mat                 files=  111  size=      0.07 MiB
+  .rst                 files=   24  size=      0.06 MiB
+  .js                  files=    6  size=      0.06 MiB
+  .apache              files=    5  size=      0.05 MiB
+  .tab                 files=    4  size=      0.05 MiB
+  .build               files=   26  size=      0.04 MiB
+  .pdf                 files=   11  size=      0.04 MiB
+  .mplstyle            files=   31  size=      0.04 MiB
+  .md                  files=   19  size=      0.04 MiB
+  .fbs                 files=    3  size=      0.03 MiB
+  .f90                 files=   62  size=      0.03 MiB
+  .toml                files=    1  size=      0.03 MiB
+  .css                 files=    8  size=      0.02 MiB
+  .external            files=    1  size=      0.02 MiB
+  .lark                files=    2  size=      0.01 MiB
+  .ps1                 files=    6  size=      0.01 MiB
+  .f                   files=   25  size=      0.01 MiB
+  .1                   files=    2  size=      0.01 MiB
+  .mjs                 files=    2  size=      0.01 MiB
+  .g4                  files=    2  size=      0.01 MiB
+  .pkl                 files=   11  size=      0.01 MiB
+  .tpl                 files=    8  size=      0.01 MiB
+  .fits                files=    1  size=      0.01 MiB
+  .thrift              files=    1  size=      0.01 MiB
+  .al                  files=   16  size=      0.01 MiB
+  .bsd                 files=    5  size=      0.01 MiB
+  .cfg                 files=    3  size=      0.01 MiB
+  .pxi                 files=    2  size=      0.00 MiB
+  .html                files=    4  size=      0.00 MiB
+  .ani                 files=    1  size=      0.00 MiB
+  .yml                 files=    2  size=      0.00 MiB
+  .gzip                files=    5  size=      0.00 MiB
+  .xz                  files=    5  size=      0.00 MiB
+  .cc                  files=    1  size=      0.00 MiB
+  .lzma                files=    5  size=      0.00 MiB
+  .nc                  files=    3  size=      0.00 MiB
+  .r                   files=    1  size=      0.00 MiB
+  .b99                 files=    2  size=      0.00 MiB
+  .pyf                 files=    8  size=      0.00 MiB
+  .xrc                 files=    1  size=      0.00 MiB
+  .fish                files=    1  size=      0.00 MiB
+  .template            files=    1  size=      0.00 MiB
+  .a99                 files=    2  size=      0.00 MiB
+  .bat                 files=    2  size=      0.00 MiB
+  .ini                 files=    2  size=      0.00 MiB
+  .xml                 files=    1  size=      0.00 MiB
+  .typed               files=   43  size=      0.00 MiB
+  .cu                  files=    1  size=      0.00 MiB
+  .ld                  files=    1  size=      0.00 MiB
+  .in                  files=    2  size=      0.00 MiB
+  .tmpl                files=    2  size=      0.00 MiB
+  .pc                  files=    1  size=      0.00 MiB
+  .lua                 files=    1  size=      0.00 MiB
+  .pth                 files=    1  size=      0.00 MiB
+  .f95                 files=    1  size=      0.00 MiB
+  .z                   files=    3  size=      0.00 MiB
+  .inc                 files=    1  size=      0.00 MiB
+  .whl                 files=    1  size=      0.00 MiB
+
+TOP 30 LARGEST FILES:
+     291.717 MB | .venv\Lib\site-packages\torch\lib\torch_cpu.dll
+     107.668 MB | .venv\Lib\site-packages\cv2\cv2.pyd
+      58.154 MB | .venv\Lib\site-packages\mediapipe\tasks\c\libmediapipe.dll
+      29.446 MB | .venv\Lib\site-packages\cv2\opencv_videoio_ffmpeg500_64.dll
+      27.967 MB | .venv\Lib\site-packages\torch\lib\torch_cpu.lib
+      19.635 MB | .venv\Lib\site-packages\numpy.libs\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll
+      19.340 MB | .venv\Lib\site-packages\torch\lib\torch_python.dll
+      19.324 MB | .venv\Lib\site-packages\scipy.libs\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll
+       8.404 MB | .venv\Lib\site-packages\torch\lib\sleef.lib
+       7.525 MB | .venv\Lib\site-packages\PIL\_avif.cp313-win_amd64.pyd
+       6.399 MB | .venv\Lib\site-packages\scipy\optimize\_highspy\_core.cp313-win_amd64.pyd
+       4.043 MB | .venv\Lib\site-packages\scipy\sparse\_sparsetools.cp313-win_amd64.pyd
+       3.676 MB | .venv\Lib\site-packages\numpy\_core\_multiarray_umath.cp313-win_amd64.pyd
+       3.584 MB | face_landmarker.task
+       2.747 MB | .venv\Lib\site-packages\scipy\io\_fast_matrix_market\_fmm_core.cp313-win_amd64.pyd
+       2.680 MB | .venv\Lib\site-packages\torch\bin\protoc.exe
+       2.658 MB | .venv\Lib\site-packages\scipy\fft\_duccfft\pyduccfft.cp313-win_amd64.pyd
+       2.550 MB | .venv\Lib\site-packages\scipy\special\_ufuncs_cxx.cp313-win_amd64.pyd
+       2.511 MB | .venv\Lib\site-packages\PIL\_imaging.cp313-win_amd64.pyd
+       2.494 MB | .venv\Lib\site-packages\torch\lib\fmt-module.lib
+       2.216 MB | .venv\Lib\site-packages\matplotlib\ft2font.cp313-win_amd64.pyd
+       2.195 MB | .venv\Lib\site-packages\scipy\linalg\_flapack.cp313-win_amd64.pyd
+       2.167 MB | .venv\Lib\site-packages\scipy\special\cython_special.cp313-win_amd64.pyd
+       2.121 MB | .venv\Lib\site-packages\torch\include\ATen\RedispatchFunctions.h
+       2.074 MB | .venv\Lib\site-packages\PIL\_imagingft.cp313-win_amd64.pyd
+       1.968 MB | .venv\Lib\site-packages\fontTools\misc\bezierTools.c
+       1.680 MB | .venv\Lib\site-packages\torch\include\ATen\VmapGeneratedPlumbing.h
+       1.580 MB | .venv\Lib\site-packages\pandas\_libs\groupby.cp313-win_amd64.pyd
+       1.577 MB | .venv\Lib\site-packages\mediapipe-1.1.0.dist-info\licenses\NOTICE
+       1.555 MB | .venv\Lib\site-packages\scipy\special\_special_ufuncs.cp313-win_amd64.pyd
+
+--------------------------------------------------------------------------------
+PROJECT: Mask_Gloves
+File count: 10
+Total size: 0.323 GiB (0.347 GB)
+
+FILE TYPES (sorted by total size):
+  .pth                 files=    2  size=    330.90 MiB
+  .py                  files=    7  size=      0.05 MiB
+  .txt                 files=    1  size=      0.00 MiB
+
+TOP 30 LARGEST FILES:
+     165.452 MB | best_model_v2.pth
+     165.451 MB | best_model.pth
+       0.015 MB | evaluate_model.py
+       0.011 MB | build_surgical.py
+       0.009 MB | download_data.py
+       0.006 MB | train.py
+       0.005 MB | infer.py
+       0.004 MB | finetune.py
+       0.004 MB | eval_test.py
+       0.000 MB | requirements.txt
+
+--------------------------------------------------------------------------------
+SCAN WARNINGS / ERRORS:
+  None
+
+Note: File sizes are based on filesystem metadata. No model weights or other file contents were loaded.
